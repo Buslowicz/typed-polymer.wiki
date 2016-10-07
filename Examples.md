@@ -42,7 +42,7 @@ MyComponent.create()
 ```
 
 ## @template
-Provide an HTML template, as a string. Currently templates have to be inline, but will be possible to provide a path to a template
+Provide an HTML template, as a string. Currently templates have to be inline, but will be possible to provide a path to a template.
 ```TypeScript
 @template(`<h1>Hello World!</h1>`)
 class MyComponent extends TypedPolymer {
@@ -52,9 +52,9 @@ MyComponent.register();
 ```
 
 ## @styles
-Provide a list of styles (contents for the `<style>` tags)
+Provide a list of styles (contents for the `<style>` tags), or [shared styles](https://www.polymer-project.org/1.0/docs/devguide/styling#style-modules) names (order of style as declared).
 ```TypeScript
-@styles([`:host {display: none} h1 {display: flex}`])
+@styles(["normalize-css", `:host {display: none} h1 {display: flex}`])
 class MyComponent extends TypedPolymer {
   // ...
 }
@@ -62,7 +62,7 @@ MyComponent.register();
 ```
 
 ## @extend
-Extend native HTML elements
+Extend native HTML elements.
 ```TypeScript
 @extend("button")
 class MyComponent extends TypedPolymer {
@@ -72,7 +72,7 @@ MyComponent.register();
 ```
 
 ## @hostAttributes
-Static attributes on host
+Static attributes on host.
 ```TypeScript
 @hostAttributes({ contenteditable: true })
 class MyComponent extends TypedPolymer {
@@ -81,7 +81,7 @@ class MyComponent extends TypedPolymer {
 ```
 
 ## @behavior
-Add a behavior to the component
+Add a behavior to the component.
 ```TypeScript
 @behavior(MyBehavior)
 class MyComponent extends TypedPolymer {
@@ -90,7 +90,7 @@ class MyComponent extends TypedPolymer {
 ```
 
 ## @set
-`@set` decorator is used to create a property (or a computed property)
+`@set` decorator is used to create a property (or a computed property).
 It has the total of 5 interfaces:
 * `@set(DefaultValue) property` - set the default value and guess the type
 * `@set(Type) property` - set the type only (default value will be undefined)
@@ -112,7 +112,7 @@ MyComponent.register();
 ```
 
 ## @reflectToAttribute
-Causes the corresponding attribute to be set on the host node when the property value changes
+Causes the corresponding attribute to be set on the host node when the property value changes.
 
 ```TypeScript
 class MyComponent extends TypedPolymer {
@@ -122,7 +122,7 @@ MyComponent.register();
 ```
 
 ## @readOnly
-Makes it impossible to set the property directly by assignment or data binding
+Makes it impossible to set the property directly by assignment or data binding.
 
 ```TypeScript
 class MyComponent extends TypedPolymer {
@@ -132,7 +132,7 @@ MyComponent.register();
 ```
 
 ## @notify
-Makes the property available for two-way data binding
+Makes the property available for two-way data binding.
 
 ```TypeScript
 class MyComponent extends TypedPolymer {
@@ -142,7 +142,7 @@ MyComponent.register();
 ```
 
 ## @once
-Registers a handler to the event, that will unregister once fired
+Registers a handler to the event, that will unregister once fired.
 
 ```TypeScript
 class MyComponent extends TypedPolymer {
@@ -152,7 +152,7 @@ class MyComponent extends TypedPolymer {
 ```
 
 ## @on
-Registers a handler to the event
+Registers a handler to the event.
 
 ```TypeScript
 class MyComponent extends TypedPolymer {
@@ -168,7 +168,7 @@ class MyComponent extends TypedPolymer {
 ```
 
 ## @observe
-Sets an observer function for a single property/path or a list of properties/paths
+Sets an observer function for a single property/path or a list of properties/paths.
 
 ```TypeScript
 class MyComponent extends TypedPolymer {
