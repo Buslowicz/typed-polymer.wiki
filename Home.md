@@ -14,7 +14,7 @@ Besides of default Polymer features, Typed Polymer introduces:
 * [**JS expressions**](expression-binding) in template bindings
 * [**targeted events**](targeted-events) with a css selector filter (just like _.on()_ in jQuery)
 * [**once**](once-events) events
-* [styles and template](decorators#template) provided in decorators (which is also available in PolymerTS)
+* [styles and template](decorators) provided in decorators (which is also available in PolymerTS)
 
 ## Docs
 * [Creating an element](creating-elements)
