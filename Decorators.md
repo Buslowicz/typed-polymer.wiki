@@ -1,6 +1,7 @@
 Typed Polymer embraces the power od ES7/TypeScript decorators. There are 3 types of decorators used by Typed Polymer: Class, Property and Method (there is also parameter decorator, but so far not used in this project). Below is a list of available decorators. For more details on how to use them, see [examples](examples).
 
 ## Class decorators
+* @register(name?: string) - a way to register a component (has to go as a first decorator)
 * @template(template: string) - add a template to the component
 * @styles(styles: string[]) - add styles to the template
 * @extend(baseElement: string) - provide the tag to extend
