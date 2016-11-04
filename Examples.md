@@ -13,6 +13,13 @@ class MyComponent extends TypedPolymer {}
 MyComponent.register("my-new-name"); // will register `my-new-name`
 ```
 
+You can also use a decorator instead of `.register()` function.
+```TypeScript
+@register class MyComponent extends TypedPolymer {}
+
+@register("another-named-component") class AnotherComponent extends TypedPolymer {}
+```
+
 ## Creating an instance
 There are 3 ways of creating an instance.
 
