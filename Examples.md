@@ -48,6 +48,9 @@ document.CreateElement("my-component")
 MyComponent.create()
 ```
 
+## @register
+There are 2 ways of registering components, using `MyComponent.register()` function and `@register` decorator. It works the same way as the function (with or without a name). The only restriction is that if you use it, it has to go as a **first** decorator.
+
 ## @template
 Provide an HTML template, as a string. Currently templates have to be inline, but will be possible to provide a path to a template.
 ```TypeScript
